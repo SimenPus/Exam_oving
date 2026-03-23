@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Digitalt Bibliotek</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<h1>Digitalt Bibliotek</h1>
+
+<nav>
+<a href="index.html">Bibliotek</a>
+<a href="addBook.html">Legg til bok</a>
+<a href="faq.html">FAQ</a>
+<a href="admin.html">Admin</a>
+<a href="login.html">Login</a>
+</nav>
+
+<input type="text" id="search" placeholder="Søk etter bok">
+
+<select id="category">
+<option value="">Alle</option>
+<option>Fantasy</option>
+<option>Krim</option>
+<option>Roman</option>
+<option>Sci-fi</option>
+</select>
+
+<div id="bookList"></div>
+
+<script type="module" src="js/books.js"></script>
+
+</body>
+</html>
